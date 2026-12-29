@@ -14,15 +14,15 @@ body:
     attributes:
       label: Words
       description: What you think. Any language is welcome.
-      placeholder: About the mother, kinship between robots, a design idea, a worry, a question...
+      placeholder: An answer, an idea, a worry, another question...
     validations:
       required: false
   - type: input
     id: topic
     attributes:
       label: Topic
-      description: "One of: the mother, kinship, design idea, a question, a worry, something else."
-      placeholder: kinship
+      description: "The branch it grows from, one of: birth or copy, who gives birth, the act, the newborn, what is passed on, what forms between them, them and us, what we feel, what we owe."
+      placeholder: birth or copy
     validations:
       required: false
   - type: textarea
